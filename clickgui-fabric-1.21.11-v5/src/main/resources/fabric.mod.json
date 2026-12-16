@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "clickgui",
+  "version": "${version}",
+  "name": "ClickGUI v5",
+  "description": "Nowoczesne Click GUI v5 (Fabric 1.21.11, client-side) z modulami Fly, Fake Lag (1-2000ms) i Backtrack (1-2000ms) + 3D obrys gracza.",
+  "authors": [
+    "ClickGUI"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.clickgui.ClickGuiMod"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "clickgui.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
